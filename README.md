@@ -19,5 +19,5 @@ Simple little website that takes a YouTube URL (Share and Embed URLs and Video I
 - https://yt-to-ytnocookie.altie122.xyz (main website)
 
 ## License
-MIT © 2024–present Altie122 Studios, LLC
+MIT © 2023–present Altie122 Studios, LLC
 See the [LICENSE](./LICENSE) file for full details and trademark disclaimers.
